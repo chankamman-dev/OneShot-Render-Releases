@@ -7,12 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/latest">稳定版说明</a> · <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/tag/v3.0.0-preview.5">预览版说明</a> · <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-P5-Aphrodite.zip">雕像工程</a> · <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases">全部版本</a>
+  <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/tag/v3.0.0-preview.5">3.0 新功能</a> · <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-P5-Aphrodite.zip">雕像工程</a> · <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases">全部版本</a>
 </p>
 
 把 STL、OBJ 或 3MF 模型拖进 **OneShot Render**，选材质、摆灯，按 `F12` 出图。也可以从 ZBrush 直接发送模型。
 
-日常使用建议选 **2.14.3 稳定版**。下方的材质节点和视口布光需要 **3.0 Preview 5**。两个便携包都支持光追，AI 完整版另含社区修改的静帧增强运行库。试用时请**另存工程副本**。
+日常使用建议选 [**2.14.3 稳定版**](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/latest)。想试材质节点和视口布光，选 **3.0 Preview 5**。两个便携包都支持光追，AI 完整版另含社区修改的静帧增强运行库。试用时请**另存工程副本**。
 
 <details>
 <summary><strong>下载、安装与显卡要求</strong></summary>
@@ -32,13 +32,13 @@ GitHub 自动生成的 `Source code` 压缩包不含程序。
 
 在 3.0 的「库 → 场景库」打开「节点材质练习」，用顶栏的「方案」切换材质。选中青瓷，进入「材质 → 编辑材质节点」，拖动「区间映射」的黑色标，就能改变金线的宽度。
 
-[查看节点编辑器](https://raw.githubusercontent.com/chankamman-dev/OneShot-Render-Releases/dc48b1da2eec42a91050b38d98fae8ca21992b82/media/nodes.webp)　·　[下载青瓷金缮 8K 原图](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-P5-Porcelain-Gold-8K.png)
+[节点编辑器](https://raw.githubusercontent.com/chankamman-dev/OneShot-Render-Releases/dc48b1da2eec42a91050b38d98fae8ca21992b82/media/nodes.webp) · [下载 8K 原图](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-P5-Porcelain-Gold-8K.png)
 
 ## 在模型上移动高光
 
 <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-P5-Lighting.png"><img src="https://raw.githubusercontent.com/chankamman-dev/OneShot-Render-Releases/dc48b1da2eec42a91050b38d98fae8ca21992b82/media/light.webp" width="100%" alt="在 OneShot Render 视口里拖动灯位和灯面，右侧可以精确调整参数。点击下载原尺寸截图。"></a>
 
-在「灯光 → 布光」开启「视口布光」。点「定位高光」，在模型表面拖出想要的反光位置。拉动方块改变灯面大小，滚动滚轮调节亮度。
+在「灯光 → 布光」开启「视口布光」。点「定位高光」，在模型表面拖出想要的反光位置。拖动方块改变灯面大小，用滚轮调节亮度。
 
 ## 用雕像练习布光
 
@@ -46,7 +46,7 @@ GitHub 自动生成的 `Source code` 压缩包不含程序。
 
 从左到右是月白石、青铜包浆和绛红釉。打开 `Aphrodite-P5.mpscene`，切换到「五官」机位。对比方案 **01 和 02**，看灯面缩小后鼻梁的投影如何变硬。换到 **03**，观察主灯移到右侧后脸颊的明暗。
 
-[**下载雕像工程 · 49 MiB**](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-P5-Aphrodite.zip)　·　[仅下载离线演示 · 33 MiB](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-Preview-5.html)　·　[查看布光动图](https://raw.githubusercontent.com/chankamman-dev/OneShot-Render-Releases/dc48b1da2eec42a91050b38d98fae8ca21992b82/media/studio.webp)
+[**下载工程**](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-P5-Aphrodite.zip) · [离线演示](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-Preview-5.html) · [布光动图](https://raw.githubusercontent.com/chankamman-dev/OneShot-Render-Releases/dc48b1da2eec42a91050b38d98fae8ca21992b82/media/studio.webp)
 
 <details>
 <summary><strong>首次使用与 ZBrush 联动</strong></summary>
@@ -54,7 +54,7 @@ GitHub 自动生成的 `Source code` 压缩包不含程序。
 - 按 `F1` 打开操作指南。3.0 支持 STL、OBJ、PLY、3MF、FBX、GLB、glTF 和 DAE。
 - 在「设置 → ZBrush 联动」选择对应版本并安装插件。首次使用可运行双向测试。
 - 在「设置 → 关于与更新」管理 GitHub 自动检查。程序只提示新版本，下载和安装由你决定。
-- 雕像工程包已经包含离线演示页。只想看效果时，单独下载 HTML 文件，用浏览器打开即可比较九套方案、切换材质和慢放操作录屏。
+- 雕像工程包（49 MiB）含三款独立材质和离线演示页。只想看效果时，单独下载演示页（33 MiB），用浏览器打开即可比较九套方案、切换材质和慢放操作录屏。
 
 </details>
 
