@@ -3,24 +3,25 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v2.14.3/OneShot-Render-2.14.3-Setup-x64.exe"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/chankamman-dev/OneShot-Render-Releases/dc48b1da2eec42a91050b38d98fae8ca21992b82/media/get-stable-sm.webp"><img src="https://raw.githubusercontent.com/chankamman-dev/OneShot-Render-Releases/dc48b1da2eec42a91050b38d98fae8ca21992b82/media/get-stable.webp" width="32%" alt="下载 2.14.3 稳定版安装包，EXE，143 MiB"></picture></a> <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-3.0.0-Preview.5-AI-x64.zip"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/chankamman-dev/OneShot-Render-Releases/dc48b1da2eec42a91050b38d98fae8ca21992b82/media/get-ai-sm.webp"><img src="https://raw.githubusercontent.com/chankamman-dev/OneShot-Render-Releases/dc48b1da2eec42a91050b38d98fae8ca21992b82/media/get-ai.webp" width="32%" alt="下载 3.0 Preview 5 AI 完整版，ZIP，405 MiB"></picture></a> <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-3.0.0-Preview.5-Portable-x64.zip"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/chankamman-dev/OneShot-Render-Releases/dc48b1da2eec42a91050b38d98fae8ca21992b82/media/get-portable-sm.webp"><img src="https://raw.githubusercontent.com/chankamman-dev/OneShot-Render-Releases/dc48b1da2eec42a91050b38d98fae8ca21992b82/media/get-portable.webp" width="32%" alt="下载 3.0 Preview 5 轻量版，ZIP，291 MiB"></picture></a>
+  <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0/OneShot-Render-3.0.0-Setup-x64.exe"><strong>下载 OneShot Render 3.0.0 正式版　·　Windows x64　·　447 MiB</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/tag/v3.0.0-preview.5">3.0 新功能</a> · <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-P5-Aphrodite.zip">雕像工程</a> · <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases">全部版本</a>
+  <a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/tag/v3.0.0">更新说明</a>　·　<a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0/SHA256SUMS.txt">SHA-256 校验</a>　·　<a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-P5-Aphrodite.zip">雕像工程</a>　·　<a href="https://github.com/chankamman-dev/OneShot-Render-Releases/releases">历史版本</a>
 </p>
 
 把 STL、OBJ 或 3MF 模型拖进 **OneShot Render**，选材质、摆灯，按 `F12` 出图。也可以从 ZBrush 直接发送模型。
 
-日常使用建议选 [**2.14.3 稳定版**](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/latest)。想试材质节点和视口布光，选 **3.0 Preview 5**。两个便携包都支持光追，AI 完整版另含社区修改的静帧增强运行库。试用时请**另存工程副本**。
+**3.0 正式版** 内置 16 张 2K HDR 并默认安装 AI 静帧增强。支持节点材质、视口布光、贴花与局部上色、8K 静帧和轴向尺寸标注。安装包内含 9 个示例工程，按 `K` 打开场景库即可练习。
 
 <details>
 <summary><strong>下载、安装与显卡要求</strong></summary>
 
-- **[稳定版 2.14.3](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v2.14.3/OneShot-Render-2.14.3-Setup-x64.exe)**　保存作品，退出 OneShot Render 和 ZBrush，再运行安装包。默认安装到当前用户的应用程序目录。
-- **[3.0 AI 完整版](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-3.0.0-Preview.5-AI-x64.zip)** 或 **[3.0 轻量版](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/OneShot-Render-3.0.0-Preview.5-Portable-x64.zip)**　任选一个 ZIP，完整解压到新的可写目录，运行 `OneShot Render.exe`，可与稳定版并存。[校验下载文件](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0-preview.5/SHA256SUMS.txt)
+- [**下载 3.0.0 安装包**](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/download/v3.0.0/OneShot-Render-3.0.0-Setup-x64.exe)　先保存作品并退出旧版 OneShot，用日常 Windows 账户运行安装程序。升级请沿用正式版目录，避开预览版解压目录。
+- **按需选择**　AI 静帧增强默认勾选，可取消。预览完成后点「AI增强」查看分屏对比。常规渲染无需 AI 模块。
+- **离线环境图库**　在「灯光 → 环境 → HDR 环境图库」直接切换 16 张来自 [Poly Haven 的 CC0 环境图](https://polyhaven.com/license)，保留已有个人图库。
 - **显卡**　普通视口可独立使用。3.0 的视口光追和路径追踪需要支持 DXR 1.1 的显卡。AI 增强另需兼容的 NVIDIA 显卡和驱动，使用的[社区修改版 DLSS NR](https://github.com/RankFTW/rhi-repo/releases/tag/dlssnr-310.8.SF-v2) 没有 NVIDIA 数字签名。
-- **工程兼容性**　含节点的 v12 工程和 v7 材质无法用 Preview 4 及更早版本打开。
+- **工程兼容性**　含节点的 v12 工程和 v7 材质无法用 Preview 4 及更早版本打开。 升级前请按 `Ctrl + Shift + S` 另存副本。
 
 GitHub 自动生成的 `Source code` 压缩包不含程序。
 
@@ -52,7 +53,8 @@ GitHub 自动生成的 `Source code` 压缩包不含程序。
 <summary><strong>首次使用与 ZBrush 联动</strong></summary>
 
 - 按 `F1` 打开操作指南。3.0 支持 STL、OBJ、PLY、3MF、FBX、GLB、glTF 和 DAE。
-- 在「设置 → ZBrush 联动」选择对应版本并安装插件。首次使用可运行双向测试。
+- 在安装向导中核对 ZBrush 2022–2026 的版本。已有的官方插件会自动更新绑定。安装完成后保存并重启 ZBrush，选「同步 → 发送当前」核对 OneShot 窗口显示 v3.0.0。
+- 联动异常时，到新版「设置 → ZBrush 联动」核对路径并修复。可在「设置 → 系统诊断」查看或导出日志，日志不会自动上传。
 - 在「设置 → 关于与更新」管理 GitHub 自动检查。程序只提示新版本，下载和安装由你决定。
 - 雕像工程包（49 MiB）含三款独立材质和离线演示页。只想看效果时，单独下载演示页（33 MiB），用浏览器打开即可比较九套方案、切换材质和慢放操作录屏。
 
