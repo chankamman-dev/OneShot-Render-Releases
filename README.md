@@ -14,6 +14,29 @@
 
 **3.0.2 正式版** 支持同步编辑共享材质，也能随时把单个部件分出来。顶栏拨轮可调焦距，新增的「无影棚」保留灯光并移除棚纸和地面。安装包内含 12 个示例工程、16 张 2K HDR 和可选的 AI 静帧增强组件。
 
+[**试用 3.1 Preview 1**](https://github.com/chankamman-dev/OneShot-Render-Releases/releases/tag/v3.1.0-preview.1)　可与正式版并存。欢迎页可以转动光圈、换材质，安装结束后点「体验材质节点」直接打开极光示例。
+
+<details>
+<summary><strong>看看 3.1 的节点、光追和安装界面</strong></summary>
+
+打开材质节点，按 `Shift + A` 或在空白处点右键。悬停看节点的效果和用途，按住 `Ctrl + Shift` 点一个输出口，单独检查这条分支。
+
+![节点分类、搜索和悬停预览](media/node-guide-310.png)
+
+用 `Shift + F12` 在节点工作台打开光追，可以切换预览模型和材质球。点「应用」会同步当前材质的所有关联部件。
+
+![多输出纹理节点和光追预览](media/node-ports-310.png)
+
+点顶栏太阳切换亮色，`F8` 固定当前画面做前后对照。
+
+![亮色工作区和光圈示例](media/iris-light-310.png)
+
+安装时可拖动光圈，点击下方三颗色球分别看橙釉、白瓷和变彩。预览版使用独立目录和偏好设置，保留现有 ZBrush 绑定。试用旧工程请另存副本。
+
+![3.1 安装器](media/iris-setup-310.png)
+
+</details>
+
 <details>
 <summary><strong>下载、安装与显卡要求</strong></summary>
 
